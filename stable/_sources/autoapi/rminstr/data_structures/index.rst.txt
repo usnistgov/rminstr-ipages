@@ -1813,22 +1813,25 @@ Package Contents
    Bases: :py:obj:`NamedTuple`
 
 
-   
    Class for oraganizing 1D timeseries data, output by DataRecords.
 
    NamedTuple like object. Can be indexed or iterated like a tuple where
    index 0 is the t attribute and index 1 is the values. Has additional
    functionality usefil for time series data.
 
+   Attributes
+   ----------
+   t : np.ndarray
+       Absolute time stamps in seconds of timeseries, from when data was
+       taken.
+   values: str
+       Values of timeseries data.
 
-   :Attributes:
 
-       **t** : np.ndarray
-           Absolute time stamps in seconds of timeseries, from when data was
-           taken.
+   Initialize self.  See help(type(self)) for accurate signature.
 
-       **values: str**
-           Values of timeseries data.
+
+
 
 
 
@@ -1844,6 +1847,7 @@ Package Contents
 
    ..
        !! processed by numpydoc !!
+
 
    .. py:attribute:: t
       :type:  numpy.ndarray
